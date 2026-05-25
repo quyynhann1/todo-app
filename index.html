@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📋 Quản lý công việc</h1>
+      <p class="subtitle">Ghi lại và hoàn thành từng bước một</p>
+    </header>
+
+    <div class="input-area">
+      <input
+        type="text"
+        id="taskInput"
+        placeholder="Nhập công việc cần làm..."
+        autocomplete="off"
+      />
+      <button id="addBtn">Thêm</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <p id="emptyMsg" class="empty-msg">Chưa có công việc nào. Hãy thêm mới!</p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
